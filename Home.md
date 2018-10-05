@@ -61,8 +61,7 @@ Moverme alrededor de una zona específica
 - Ligar con tu correo y redes sociales, teléfono
 
 
-
-··· problemas
+#### problemas
 
 - lugar no ve mi reservcacion
 - pido algo y no tenoogo para Pagar
