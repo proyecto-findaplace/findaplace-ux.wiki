@@ -1,5 +1,6 @@
 # Entidades
 
+- [[Event|Event]]
 - Place
 - Reservation - Reservación
 - Event Category - Categoría de Evento
