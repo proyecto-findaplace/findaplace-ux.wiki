@@ -1,7 +1,7 @@
 # Entidades
 
 - [[Event|Event]]
-- Place
+- [[Place|Place]]
 - Reservation - Reservación
 - Event Category - Categoría de Evento
 - User - Usuario
