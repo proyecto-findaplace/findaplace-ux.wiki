@@ -1,8 +1,10 @@
 # Entidades
 
+- Place
 - Reservation - Reservación
 - Event Category - Categoría de Evento
 - User - Usuario
+- Invitation
 
 # Roles de Plataforma
 
