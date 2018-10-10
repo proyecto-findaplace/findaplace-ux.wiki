@@ -1,0 +1,7 @@
+- **name** - String
+- **image** - String
+- **latitude** - Float
+- **longitude** - Float 
+- **products** - Product->ID[]
+- **services** - Product->ID[]
+- **open_hours** - ?
