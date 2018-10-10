@@ -1,5 +1,7 @@
 - **name** - String
 - **image** - String
+- **address** - String
+- **event_categories** - EventCategory->ID[]
 - **latitude** - Float
 - **longitude** - Float 
 - **products** - Product->ID[]
