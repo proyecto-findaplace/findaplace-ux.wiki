@@ -3,6 +3,7 @@
 - Home
 - Places
 - Events
+- My Account
 
 
 # Entidades
