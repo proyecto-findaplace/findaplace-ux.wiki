@@ -6,6 +6,8 @@
 - Event Category - Categoría de Evento
 - User - Usuario
 - Invitation
+- Product
+- Service
 
 # Roles de Plataforma
 
