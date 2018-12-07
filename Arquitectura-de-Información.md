@@ -5,7 +5,7 @@
 - Reservation - Reservación
 - Event Category - Categoría de Evento
 - User - Usuario
-- Invitation
+- [[Invitation|Invitation]]
 - Product
 - Service
 
