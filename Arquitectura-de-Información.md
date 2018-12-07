@@ -2,12 +2,12 @@
 
 - [[Event|Event]]
 - [[Place|Place]]
-- Reservation - Reservación
-- Event Category - Categoría de Evento
-- User - Usuario
+- [[Reservation|Reservation]]
+- [[Event Category|Event Category]]
+- [[User|User]]
 - [[Invitation|Invitation]]
-- Product
-- Service
+- [[Product|Product]]
+- [[Service|Service]]
 
 # Roles de Plataforma
 
