@@ -1,3 +1,10 @@
+# Secciones
+
+- Home
+- Places
+- Events
+
+
 # Entidades
 
 - [[Event|Event]]
