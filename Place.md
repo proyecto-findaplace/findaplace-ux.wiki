@@ -5,5 +5,5 @@
 - **latitude** - Float
 - **longitude** - Float 
 - **products** - Product->ID[]
-- **services** - Product->ID[]
+- **services** - Service->ID[]
 - **open_hours** - ?
