@@ -1,6 +1,7 @@
 
 ### From Google Places API:
 
+- **placeId** - String
 - **name** - String
 - **image** - String
 - **address** - String
